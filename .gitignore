@@ -1,0 +1,31 @@
+# NetBeans project files
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+build/
+dist/
+nbbuild/
+nbdist/
+
+# Build output
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Sensitive config (chứa password/API key - KHÔNG commit lên GitHub)
+lib/client_secret*.json
